@@ -75,7 +75,7 @@ Output appears in the console area
 
 🧑‍💻 Author
 Mouaad Idoufkir
-Software Developer | UI/UX Designer |
+Software Engineer
 📍 Morocco 🇲🇦 | 🌐 Passionate about AI, Education & Technology
 📧 Contact: mouaadidoufkir2@gmail.com
 
