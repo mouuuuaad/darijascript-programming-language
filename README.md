@@ -61,7 +61,7 @@ jrb {
 | `rmmi`       | `throw`         | Throw an error     |
 
 🚀 How to Use
-Currently runs inside a custom IDE built by Mouaad Idoufkir
+Currently runs inside a custom IDE built by Mouaad 
 Online or offline execution support planned soon.
 
 In DarijaScript IDE:
@@ -74,10 +74,9 @@ Output appears in the console area
 # 🖼️ IDE Preview
 
 🧑‍💻 Author
-Mouaad Idoufkir
+Mouaad 
 Software Engineer
 📍 Morocco 🇲🇦 | 🌐 Passionate about AI, Education & Technology
-📧 Contact: mouaadidoufkir2@gmail.com
 
 📄 License
 This project is licensed under the MIT License.
